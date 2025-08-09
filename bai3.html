@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Khảo Sát Ý Kiến</title>
+  </head>
+  <body>
+    <header>
+      <h1>Form Khảo Sát Ý Kiến</h1>
+    </header>
+    <main>
+      <form action="">
+        <div>
+          <label for="lbl-fullname">Họ Tên:</label>
+          <input type="text" name="lbl-fullname" id="fullname" />
+        </div>
+        <div>
+          <label for="danhgia">Mức Độ Hài Lòng:</label>
+          <input id="danhgia" name="danhgia" type="range" />
+        </div>
+        <div>
+          <label for="time">Thời Gian Liên Hệ:</label>
+          <input type="time" name="time" id="name" />
+        </div>
+        <div>
+          <label>Kênh Thông Tin:</label>
+          <input type="checkbox" name="kenhthongtin" value="Facebook" />
+          Facebook
+          <input type="checkbox" name="kenhthongtin" value="Youtube" /> Youtube
+          <input type="checkbox" name="kenhthongtin" value="Website" /> Website
+        </div>
+        <div>
+          <label for="messages">Góp Ý Khác</label>
+        </div>
+        <div>
+          <textarea name="messages" id="messages"></textarea>
+        </div>
+        <button type="submit">Gửi</button>
+      </form>
+    </main>
+  </body>
+</html>

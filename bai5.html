@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Liên Hệ Nhiều Bước</title>
+  </head>
+  <body>
+    <header>
+      <h1>Form Liên Hệ Nhiều Bước</h1>
+    </header>
+    <main>
+      <fieldset style="width: 40%">
+        <legend>Thông Tin Cá Nhân</legend>
+        <div>
+          <label for="lbl-fullname">Họ Tên:</label>
+          <input type="text" id="lbl-fullname" name="fullname" />
+        </div>
+        <div>
+          <label for="lbl-email">Email:</label>
+          <input type="email" id="lbl-email" name="email" />
+        </div>
+        <div>
+          <label for="number">Số Điện Thoại</label>
+          <input type="text" id="number" name="number" />
+        </div>
+      </fieldset>
+      <fieldset style="width: 40%">
+        <legend>Thông Tin Yêu Cầu</legend>
+        <div>
+          <label for="yeucau">Loại Yêu Cầu</label>
+          <select name="yeucau" id="yeucau">
+            <option value="0">Hỗ Trợ Kỹ Thuật</option>
+          </select>
+        </div>
+        <div>
+          <label for="messages">Mô Tả</label>
+        </div>
+        <div>
+          <textarea name="messages" id="messages"></textarea>
+        </div>
+      </fieldset>
+      <fieldset style="width: 40%">
+        <legend>Thông Tin Bổ Sung</legend>
+        <div>
+          <label for="sale">
+            <input type="checkbox" name="sale" id="sale" /> Nhận Email Khuyến
+            Mãi
+          </label>
+        </div>
+        <div>
+          <label>Cách Liên Hệ:</label>
+          <label for="lbl-email">
+            <input type="radio" id="lbl-email" name="email" /> Email
+          </label>
+          <label for="number">
+            <input type="radio" id="number" name="number" /> Điện Thoại
+          </label>
+        </div>
+      </fieldset>
+      <button type="submit">Gửi Thông Tin</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Đặt Hàng Sản Phẩm</title>
+  </head>
+  <body>
+    <header>
+      <h1>Form Đặt Hàng Sản Phẩm</h1>
+    </header>
+    <main>
+      <form action="">
+        <fieldset style="width: 30%">
+          <legend>Thông Tin Đơn Hàng</legend>
+          <div>
+            <label for="iphone">Tên Sản Phẩm:</label>
+            <select name="iphone" id="iphone">
+              <option value="0">Iphone16</option>
+              <option value="1">Iphone16Plus</option>
+              <option value="2">Iphone16Pro</option>
+              <option value="3">Iphone16ProMax</option>
+            </select>
+          </div>
+          <div>
+            <label for="number">Số Lượng:</label>
+            <input
+              type="number"
+              name="number"
+              id="number"
+              style="width: 40px"
+            />
+          </div>
+          <div>
+            <label for="lbl-avatar">Upload Ảnh Thanh Toán:</label>
+            <input type="file" id="lbl-avatar" name="Avatar" />
+          </div>
+        </fieldset>
+        <button>Đặt Hàng</button>
+      </form>
+    </main>
+  </body>
+</html>

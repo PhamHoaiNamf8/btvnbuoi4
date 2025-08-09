@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký</title>
+  </head>
+  <body>
+    <form>
+      <table border="1" width="30%" cellpadding="10" cellspacing="2">
+        <tr>
+          <th colspan="2">Đăng Ký</th>
+        </tr>
+        <tr>
+          <td>
+            <label for="lbl-fullname">Full Name</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              id="lbl-fullname"
+              name="fullname"
+              placeholder="Nhập Fullname"
+              style="width: 90%"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="lbl-user">Username</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              id="lpl-user"
+              name="user"
+              placeholder="Nhập Tên"
+              style="width: 90%"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="password">Password</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              id="password"
+              name="password"
+              placeholder="Nhập Mật Khẩu"
+              style="width: 90%"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="confirm">Nhập Lại Password</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              id="confirm"
+              name="confirm"
+              placeholder="Nhập Lại Mật Khẩu"
+              style="width: 90%"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="gender">Giới Tính</label>
+          </td>
+          <td>
+            <label>
+              <input type="radio" name="gender" value="male" />
+              Nam
+            </label>
+            <label>
+              <input type="radio" name="gender" value="female" />
+              Nữ
+            </label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="birthday">Ngày Sinh</label>
+          </td>
+          <td>
+            <select name="birthday" id="birthday">
+              <option value="0">Ngày 1</option>
+            </select>
+            <select name="birthday" id="birthday">
+              <option value="0">Tháng 1</option>
+            </select>
+            <select name="birthday" id="birthday">
+              <option value="0">Năm 2015</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="messages">Địa Chỉ</label>
+          </td>
+          <td>
+            <textarea name="messages" id="messages"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="Avatar">Avatar</label>
+          </td>
+          <td>
+            <input type="file" name="Avatar" id="Avatar" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="like">Sở Thích</label>
+          </td>
+          <td>
+            <input type="checkbox" name="like" value="flim" /> Xem Phim
+            <input type="checkbox" name="like" value="gym" />Thể Thao
+            <input type="checkbox" name="like" value="web" /> Web
+          </td>
+        </tr>
+        <th colspan="2">
+          <button type="reset">Reset</button>
+          <button type="submit">OK</button>
+        </th>
+      </table>
+    </form>
+  </body>
+</html>

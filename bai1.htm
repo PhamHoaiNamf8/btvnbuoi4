@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Đăng Ký Tài Khoản</title>
+  </head>
+  <body>
+    <header><h1>Form Đăng Ký Tài Khoản</h1></header>
+    <main>
+      <form action="">
+        <div>
+          <label for="lbl-fullname">Họ Tên:</label>
+          <input type="text" id="lbl-fullname" name="fullname" />
+        </div>
+        <div>
+          <label for="lbl-email">Email:</label>
+          <input type="email" id="lbl-email" name="email" />
+        </div>
+        <div>
+          <label for="lbl-password">Mật Khẩu:</label>
+          <input type="password" id="lbl-password" name="password" />
+        </div>
+        <div>
+          <label for="lbl-birthday">Ngày Sinh:</label>
+          <input type="date" id="lbl-birthday" name="birthday" />
+        </div>
+        <div>
+          <label>Giới Tính:</label>
+          <input type="radio" name="gender" value="male" /> Nam
+          <input type="radio" name="gender" value="female" /> Nữ
+          <input type="radio" name="gender" value="unknown" /> Khác
+        </div>
+        <div>
+          <label>Sở Thích:</label>
+          <input type="checkbox" name="sothich" value="game" /> Game
+          <input type="checkbox" name="sothich" value="travel" /> Du Lịch
+          <input type="checkbox" name="sothich" value="gym" /> Thể Thao
+        </div>
+        <div>
+          <label for="messages">Mô Tả Bản Thân</label>
+        </div>
+        <div>
+          <textarea name="messages" id="messages"></textarea>
+        </div>
+        <button type="submit">Đăng Ký</button>
+        <button type="reset">Xóa</button>
+      </form>
+    </main>
+  </body>
+</html>
