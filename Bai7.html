@@ -6,7 +6,7 @@
     <title>Đăng Ký</title>
   </head>
   <body>
-    <form>
+    <form method="post">
       <table border="1" width="30%" cellpadding="10" cellspacing="2">
         <tr>
           <th colspan="2">Đăng Ký</th>
@@ -119,9 +119,14 @@
             <label for="like">Sở Thích</label>
           </td>
           <td>
-            <input type="checkbox" name="like" value="flim" /> Xem Phim
-            <input type="checkbox" name="like" value="gym" />Thể Thao
-            <input type="checkbox" name="like" value="web" /> Web
+            <label
+              ><input type="checkbox" name="like" value="flim" /> Xem
+              Phim</label
+            >
+            <label
+              ><input type="checkbox" name="like" value="gym" />Thể Thao</label
+            >
+            <label><input type="checkbox" name="like" value="web" /> Web</label>
           </td>
         </tr>
         <th colspan="2">
